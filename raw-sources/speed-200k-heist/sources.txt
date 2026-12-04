@@ -1,0 +1,37 @@
+Speed $200K heist + "I left Jason" - original stream recordings (Speed vs Kai, "first to make $1M in GTA 6", 24 Nov 2026)
+Both files: 180.0 s, 1920x1080, 60 fps, H.264 + AAC. Unedited windows straight from each VOD.
+The two windows are cut at the same real-world moment (Kai's stream started 221 s after Speed's),
+so they line up to within ~2 s; fine-sync on the "Wait, I left Jason" line.
+
+speed_raw.mp4  - IShowSpeed's stream (YouTube)
+  VOD:   https://www.youtube.com/watch?v=91c96JtcIFg
+  Window: 4:05:40 - 4:08:40 of the VOD (14740-14920 s)
+  Shows: Speed driving the BOAT after the heist; Speed facecam bottom-left, Kai facecam right,
+         Kai's game screen small bottom-right, chat top-right.
+  Key lines (time in this file):
+    1:41  "Okay, that's 200K"
+    1:46  "What?"
+    1:57  "Wait... I left Jason!"
+    2:00  "Wait, what?"
+    2:20  "Where's Jason?"
+
+kai_raw.mp4  - Kai Cenat's stream (Twitch)
+  VOD:   https://www.twitch.tv/videos/2939504732  ("KAI VS SPEED: FIRST TO MAKE A MILLION DOLLARS IN GTA 6")
+  Window: 4:01:59 - 4:04:59 of the VOD (14519-14699 s)
+  Shows: Kai driving the RED CAR; Kai facecam top-left, Speed facecam + Speed's game screen small on the right.
+  Key lines (time in this file; Speed's voice is heard on Kai's stream too):
+    1:42  "I have 200K" (Kai)
+    1:48  "What?"
+    1:59  "Wait, I left Jason" (Speed, heard through Kai's stream)
+    2:04  "Wait, what?"
+  Note: Kai's on-screen race timer reads ~4 s ahead of Speed's at the same file time; audio lines are within ~2 s.
+
+Original posted clip: batch-1/clip_01_speed-pulls-off-a-200k-heist-in-gta-6-an.mp4 (Speed VOD 4:06:50-4:07:43).
+
+FILES IN THE REPO ARE SPLIT IN TWO (GitHub refuses files over 100 MB). Split losslessly (stream copy) at a keyframe:
+  speed_raw_part1.mp4 = 0:00.000-1:31.223   speed_raw_part2.mp4 = 1:31.223-3:00
+  kai_raw_part1.mp4   = 0:00.000-1:32.121   kai_raw_part2.mp4   = 1:32.121-3:00
+Rejoin each into the full 3-minute file (times above refer to the joined file):
+  printf "file 'speed_raw_part1.mp4'\nfile 'speed_raw_part2.mp4'\n" > s.txt && ffmpeg -f concat -safe 0 -i s.txt -c copy speed_raw.mp4
+  printf "file 'kai_raw_part1.mp4'\nfile 'kai_raw_part2.mp4'\n" > k.txt && ffmpeg -f concat -safe 0 -i k.txt -c copy kai_raw.mp4
+Full single files are also on Seth's Mac in ~/Documents/clip-sources/speed-200k-heist/.
