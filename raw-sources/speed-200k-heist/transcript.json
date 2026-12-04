@@ -1,0 +1,676 @@
+{
+ "offset_kai": 2.134,
+ "clock": "Speed-file seconds (speed_raw.mp4). kai_raw.mp4 time = t + offset_kai",
+ "range": [
+  90.0,
+  150.0
+ ],
+ "segments": [
+  [
+   101.0,
+   123.6
+  ],
+  [
+   131.6,
+   143.0
+  ]
+ ],
+ "words": [
+  {
+   "t": 101.4,
+   "end": 101.64,
+   "w": "Oh",
+   "who": "SPEED"
+  },
+  {
+   "t": 101.64,
+   "end": 101.76,
+   "w": "Okay,",
+   "who": "SPEED"
+  },
+  {
+   "t": 101.76,
+   "end": 102.22,
+   "w": "it's",
+   "who": "SPEED"
+  },
+  {
+   "t": 102.22,
+   "end": 102.7,
+   "w": "200",
+   "who": "SPEED"
+  },
+  {
+   "t": 102.7,
+   "end": 103.15,
+   "w": "K",
+   "who": "SPEED"
+  },
+  {
+   "t": 106.42,
+   "end": 106.87,
+   "w": "What",
+   "who": "SPEED"
+  },
+  {
+   "t": 107.22,
+   "end": 107.56,
+   "w": "oh",
+   "who": "SPEED"
+  },
+  {
+   "t": 107.56,
+   "end": 108.02,
+   "w": "my",
+   "who": "SPEED"
+  },
+  {
+   "t": 108.02,
+   "end": 108.47,
+   "w": "god",
+   "who": "SPEED"
+  },
+  {
+   "t": 109.74,
+   "end": 109.88,
+   "w": "That",
+   "who": "SPEED"
+  },
+  {
+   "t": 109.88,
+   "end": 109.98,
+   "w": "bag",
+   "who": "SPEED"
+  },
+  {
+   "t": 109.98,
+   "end": 110.06,
+   "w": "is",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.06,
+   "end": 110.36,
+   "w": "not",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.36,
+   "end": 110.52,
+   "w": "secured.",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.52,
+   "end": 110.62,
+   "w": "I",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.62,
+   "end": 110.74,
+   "w": "still",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.74,
+   "end": 110.86,
+   "w": "gotta",
+   "who": "SPEED"
+  },
+  {
+   "t": 110.86,
+   "end": 111.0,
+   "w": "get",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.0,
+   "end": 111.22,
+   "w": "that",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.22,
+   "end": 111.38,
+   "w": "bag.",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.38,
+   "end": 111.52,
+   "w": "I'm",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.52,
+   "end": 111.66,
+   "w": "gonna",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.66,
+   "end": 111.82,
+   "w": "hold",
+   "who": "SPEED"
+  },
+  {
+   "t": 111.82,
+   "end": 112.16,
+   "w": "that",
+   "who": "SPEED"
+  },
+  {
+   "t": 112.16,
+   "end": 112.61,
+   "w": "bag.",
+   "who": "SPEED"
+  },
+  {
+   "t": 112.8,
+   "end": 113.04,
+   "w": "No",
+   "who": "SPEED"
+  },
+  {
+   "t": 113.04,
+   "end": 113.2,
+   "w": "cooldown",
+   "who": "SPEED"
+  },
+  {
+   "t": 113.2,
+   "end": 113.32,
+   "w": "on",
+   "who": "SPEED"
+  },
+  {
+   "t": 113.32,
+   "end": 113.52,
+   "w": "this.",
+   "who": "SPEED"
+  },
+  {
+   "t": 113.52,
+   "end": 113.97,
+   "w": "Okay.",
+   "who": "SPEED"
+  },
+  {
+   "t": 114.92,
+   "end": 115.37,
+   "w": "Um,",
+   "who": "SPEED"
+  },
+  {
+   "t": 115.58,
+   "end": 115.72,
+   "w": "Okay,",
+   "who": "SPEED"
+  },
+  {
+   "t": 115.72,
+   "end": 115.86,
+   "w": "be",
+   "who": "SPEED"
+  },
+  {
+   "t": 115.86,
+   "end": 116.04,
+   "w": "humble",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.04,
+   "end": 116.16,
+   "w": "be",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.16,
+   "end": 116.5,
+   "w": "humble",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.5,
+   "end": 116.58,
+   "w": "be",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.56,
+   "end": 116.58,
+   "w": "humble",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.62,
+   "end": 116.76,
+   "w": "be",
+   "who": "SPEED"
+  },
+  {
+   "t": 116.76,
+   "end": 117.21,
+   "w": "humble.",
+   "who": "SPEED"
+  },
+  {
+   "t": 117.36,
+   "end": 117.46,
+   "w": "Wait,",
+   "who": "SPEED"
+  },
+  {
+   "t": 117.46,
+   "end": 117.72,
+   "w": "I",
+   "who": "SPEED"
+  },
+  {
+   "t": 117.72,
+   "end": 118.17,
+   "w": "left",
+   "who": "SPEED"
+  },
+  {
+   "t": 118.4,
+   "end": 118.85,
+   "w": "Jason",
+   "who": "SPEED"
+  },
+  {
+   "t": 122.38,
+   "end": 122.92,
+   "w": "Wait",
+   "who": "SPEED"
+  },
+  {
+   "t": 122.92,
+   "end": 123.37,
+   "w": "what",
+   "who": "SPEED"
+  },
+  {
+   "t": 127.7,
+   "end": 128.2,
+   "w": "Come",
+   "who": "KAI"
+  },
+  {
+   "t": 128.2,
+   "end": 128.65,
+   "w": "back",
+   "who": "KAI"
+  },
+  {
+   "t": 131.78,
+   "end": 131.9,
+   "w": "We",
+   "who": "KAI"
+  },
+  {
+   "t": 131.9,
+   "end": 132.02,
+   "w": "need",
+   "who": "KAI"
+  },
+  {
+   "t": 132.02,
+   "end": 132.14,
+   "w": "that",
+   "who": "KAI"
+  },
+  {
+   "t": 132.14,
+   "end": 132.24,
+   "w": "back",
+   "who": "KAI"
+  },
+  {
+   "t": 132.24,
+   "end": 132.32,
+   "w": "and",
+   "who": "KAI"
+  },
+  {
+   "t": 132.32,
+   "end": 132.42,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 132.42,
+   "end": 132.68,
+   "w": "gonna",
+   "who": "KAI"
+  },
+  {
+   "t": 132.68,
+   "end": 132.92,
+   "w": "lie",
+   "who": "KAI"
+  },
+  {
+   "t": 132.92,
+   "end": 133.08,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 133.08,
+   "end": 133.4,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 133.4,
+   "end": 133.85,
+   "w": "agree",
+   "who": "KAI"
+  },
+  {
+   "t": 134.22,
+   "end": 134.36,
+   "w": "as",
+   "who": "KAI"
+  },
+  {
+   "t": 134.36,
+   "end": 134.56,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 134.56,
+   "end": 134.84,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 134.84,
+   "end": 135.1,
+   "w": "agree",
+   "who": "KAI"
+  },
+  {
+   "t": 135.1,
+   "end": 135.22,
+   "w": "we",
+   "who": "KAI"
+  },
+  {
+   "t": 135.22,
+   "end": 135.34,
+   "w": "should",
+   "who": "KAI"
+  },
+  {
+   "t": 135.34,
+   "end": 135.44,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 135.44,
+   "end": 135.6,
+   "w": "that",
+   "who": "KAI"
+  },
+  {
+   "t": 135.6,
+   "end": 135.72,
+   "w": "as",
+   "who": "KAI"
+  },
+  {
+   "t": 135.72,
+   "end": 135.88,
+   "w": "a",
+   "who": "KAI"
+  },
+  {
+   "t": 135.88,
+   "end": 136.1,
+   "w": "victory",
+   "who": "KAI"
+  },
+  {
+   "t": 136.1,
+   "end": 136.4,
+   "w": "lap",
+   "who": "KAI"
+  },
+  {
+   "t": 136.4,
+   "end": 136.56,
+   "w": "after",
+   "who": "KAI"
+  },
+  {
+   "t": 136.56,
+   "end": 136.78,
+   "w": "this",
+   "who": "KAI"
+  },
+  {
+   "t": 136.78,
+   "end": 137.23,
+   "w": "bank",
+   "who": "KAI"
+  },
+  {
+   "t": 137.64,
+   "end": 137.78,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 137.78,
+   "end": 137.96,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 137.96,
+   "end": 138.22,
+   "w": "not",
+   "who": "KAI"
+  },
+  {
+   "t": 138.8,
+   "end": 138.96,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 138.96,
+   "end": 139.08,
+   "w": "think",
+   "who": "KAI"
+  },
+  {
+   "t": 139.08,
+   "end": 139.58,
+   "w": "it's",
+   "who": "KAI"
+  },
+  {
+   "t": 139.58,
+   "end": 140.03,
+   "w": "much",
+   "who": "KAI"
+  },
+  {
+   "t": 140.2,
+   "end": 140.65,
+   "w": "like",
+   "who": "KAI"
+  },
+  {
+   "t": 140.94,
+   "end": 141.48,
+   "w": "where's",
+   "who": "SPEED"
+  },
+  {
+   "t": 141.48,
+   "end": 141.93,
+   "w": "Jason",
+   "who": "SPEED"
+  },
+  {
+   "t": 142.24,
+   "end": 142.69,
+   "w": "at",
+   "who": "SPEED"
+  },
+  {
+   "t": 142.56,
+   "end": 142.94,
+   "w": "better",
+   "who": "KAI"
+  },
+  {
+   "t": 142.94,
+   "end": 143.2,
+   "w": "for",
+   "who": "KAI"
+  },
+  {
+   "t": 143.2,
+   "end": 143.42,
+   "w": "us",
+   "who": "KAI"
+  },
+  {
+   "t": 143.42,
+   "end": 143.84,
+   "w": "to",
+   "who": "KAI"
+  },
+  {
+   "t": 143.84,
+   "end": 144.29,
+   "w": "arm.",
+   "who": "KAI"
+  },
+  {
+   "t": 144.56,
+   "end": 144.68,
+   "w": "Let's",
+   "who": "KAI"
+  },
+  {
+   "t": 144.68,
+   "end": 144.8,
+   "w": "get",
+   "who": "KAI"
+  },
+  {
+   "t": 144.8,
+   "end": 144.92,
+   "w": "this",
+   "who": "KAI"
+  },
+  {
+   "t": 144.92,
+   "end": 145.02,
+   "w": "out",
+   "who": "KAI"
+  },
+  {
+   "t": 145.02,
+   "end": 145.24,
+   "w": "the",
+   "who": "KAI"
+  },
+  {
+   "t": 145.24,
+   "end": 145.69,
+   "w": "way",
+   "who": "KAI"
+  },
+  {
+   "t": 146.08,
+   "end": 146.53,
+   "w": "Wait,",
+   "who": "SPEED"
+  },
+  {
+   "t": 148.34,
+   "end": 148.52,
+   "w": "Wait,",
+   "who": "SPEED"
+  },
+  {
+   "t": 148.52,
+   "end": 148.66,
+   "w": "I",
+   "who": "SPEED"
+  },
+  {
+   "t": 148.66,
+   "end": 148.76,
+   "w": "think",
+   "who": "SPEED"
+  },
+  {
+   "t": 148.76,
+   "end": 148.92,
+   "w": "we",
+   "who": "SPEED"
+  },
+  {
+   "t": 148.92,
+   "end": 149.22,
+   "w": "made",
+   "who": "SPEED"
+  },
+  {
+   "t": 149.22,
+   "end": 149.32,
+   "w": "it.",
+   "who": "SPEED"
+  },
+  {
+   "t": 149.32,
+   "end": 149.44,
+   "w": "I",
+   "who": "SPEED"
+  },
+  {
+   "t": 149.44,
+   "end": 149.56,
+   "w": "think",
+   "who": "SPEED"
+  },
+  {
+   "t": 149.56,
+   "end": 149.64,
+   "w": "we",
+   "who": "SPEED"
+  },
+  {
+   "t": 149.58,
+   "end": 149.82,
+   "w": "made",
+   "who": "SPEED"
+  }
+ ],
+ "overlaps": [
+  [
+   142.56,
+   142.69
+  ]
+ ],
+ "notes": [
+  "Word times from whisper.cpp DTW, shifted 0.10 s earlier (DTW lands late), same as the clipper.",
+  "Each stream transcribed separately; a word heard on both streams is listed once.",
+  "Speaker = which mic it is louder on (own mic is louder on own stream) + lip movement on each streamer's own facecam.",
+  "Removed as game dialogue (on-screen subtitles, OCR on Kai's stream): 'What can I do for you?', 'Eh, you know, the usual if you got it', 'Yeah, I'm buying', 'Because you're smart, I'll send you the route' (~90.5-104.0).",
+  "Correction to the draft: 'Where's Jason at?' (~140.8-142.6) is louder on Speed's mic, so it is SPEED, not KAI as in the 34 s draft. Kai starts 'It's better for us to arm' right after.",
+  "Set by hand where one short word could not be told apart: 'at' (~142.2) SPEED (ends 'where's Jason at'); 'back' (~128.2) KAI (Kai's 'Come back'); 'way' (~145.2) KAI (Kai's 'Let's get this out the way')."
+ ]
+}
