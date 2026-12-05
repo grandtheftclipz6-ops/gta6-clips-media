@@ -1,0 +1,758 @@
+{
+ "offset_kai": 2.134,
+ "clock": "Speed-file seconds (speed_raw.mp4). kai_raw.mp4 time = t + offset_kai. Stems start at 99.000.",
+ "range": [
+  99.0,
+  146.0
+ ],
+ "segments": [
+  [
+   101.0,
+   123.6
+  ],
+  [
+   131.6,
+   143.0
+  ]
+ ],
+ "stems": {
+  "speed_vocals": "stems/speed_vocals.flac",
+  "speed_game": "stems/speed_game.flac",
+  "kai_vocals": "stems/kai_vocals.flac",
+  "kai_game": "stems/kai_game.flac",
+  "format": "48 kHz stereo FLAC, 47.000 s, sample 0 = Speed time 99.000 (Kai stems already shifted by offset_kai)",
+  "separation": "Demucs htdemucs, two stems (vocals / no_vocals)"
+ },
+ "words": [
+  {
+   "t": 100.28,
+   "end": 100.66,
+   "w": "Yeah,",
+   "who": "OTHER"
+  },
+  {
+   "t": 100.66,
+   "end": 101.0,
+   "w": "I'm",
+   "who": "OTHER"
+  },
+  {
+   "t": 101.0,
+   "end": 101.42,
+   "w": "buying",
+   "who": "OTHER"
+  },
+  {
+   "t": 101.42,
+   "end": 101.72,
+   "w": "because",
+   "who": "OTHER"
+  },
+  {
+   "t": 101.56,
+   "end": 101.76,
+   "w": "Okay,",
+   "who": "SPEED"
+  },
+  {
+   "t": 101.76,
+   "end": 102.24,
+   "w": "that's",
+   "who": "SPEED"
+  },
+  {
+   "t": 102.24,
+   "end": 102.84,
+   "w": "200K",
+   "who": "SPEED"
+  },
+  {
+   "t": 102.84,
+   "end": 103.28,
+   "w": "I'll",
+   "who": "OTHER"
+  },
+  {
+   "t": 103.28,
+   "end": 103.42,
+   "w": "send",
+   "who": "OTHER"
+  },
+  {
+   "t": 103.42,
+   "end": 103.56,
+   "w": "you",
+   "who": "OTHER"
+  },
+  {
+   "t": 103.56,
+   "end": 103.82,
+   "w": "the",
+   "who": "OTHER"
+  },
+  {
+   "t": 103.82,
+   "end": 104.27,
+   "w": "route",
+   "who": "OTHER"
+  },
+  {
+   "t": 106.36,
+   "end": 106.81,
+   "w": "what?",
+   "who": "SPEED"
+  },
+  {
+   "t": 107.24,
+   "end": 107.54,
+   "w": "oh",
+   "who": "SPEED"
+  },
+  {
+   "t": 107.54,
+   "end": 108.12,
+   "w": "my",
+   "who": "SPEED"
+  },
+  {
+   "t": 108.12,
+   "end": 108.57,
+   "w": "god",
+   "who": "SPEED"
+  },
+  {
+   "t": 109.72,
+   "end": 109.88,
+   "w": "That",
+   "who": "OTHER"
+  },
+  {
+   "t": 109.88,
+   "end": 109.98,
+   "w": "bag",
+   "who": "OTHER"
+  },
+  {
+   "t": 109.98,
+   "end": 110.06,
+   "w": "is",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.06,
+   "end": 110.34,
+   "w": "not",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.34,
+   "end": 110.52,
+   "w": "secured.",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.52,
+   "end": 110.62,
+   "w": "I",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.62,
+   "end": 110.74,
+   "w": "still",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.74,
+   "end": 110.84,
+   "w": "gotta",
+   "who": "OTHER"
+  },
+  {
+   "t": 110.84,
+   "end": 111.0,
+   "w": "get",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.0,
+   "end": 111.22,
+   "w": "that",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.22,
+   "end": 111.38,
+   "w": "bag.",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.38,
+   "end": 111.52,
+   "w": "I'm",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.52,
+   "end": 111.66,
+   "w": "gonna",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.66,
+   "end": 111.82,
+   "w": "hold",
+   "who": "OTHER"
+  },
+  {
+   "t": 111.82,
+   "end": 112.14,
+   "w": "that",
+   "who": "OTHER"
+  },
+  {
+   "t": 112.14,
+   "end": 112.59,
+   "w": "bag.",
+   "who": "OTHER"
+  },
+  {
+   "t": 112.8,
+   "end": 113.02,
+   "w": "No",
+   "who": "OTHER"
+  },
+  {
+   "t": 113.02,
+   "end": 113.18,
+   "w": "cooldown",
+   "who": "OTHER"
+  },
+  {
+   "t": 113.18,
+   "end": 113.32,
+   "w": "on",
+   "who": "OTHER"
+  },
+  {
+   "t": 113.32,
+   "end": 113.54,
+   "w": "this.",
+   "who": "OTHER"
+  },
+  {
+   "t": 113.54,
+   "end": 113.99,
+   "w": "Okay.",
+   "who": "OTHER"
+  },
+  {
+   "t": 114.94,
+   "end": 115.39,
+   "w": "Um",
+   "who": "OTHER"
+  },
+  {
+   "t": 115.56,
+   "end": 115.72,
+   "w": "Okay,",
+   "who": "OTHER"
+  },
+  {
+   "t": 115.72,
+   "end": 115.86,
+   "w": "be",
+   "who": "OTHER"
+  },
+  {
+   "t": 115.86,
+   "end": 116.04,
+   "w": "humble",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.04,
+   "end": 116.16,
+   "w": "be",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.16,
+   "end": 116.52,
+   "w": "humble",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.52,
+   "end": 116.56,
+   "w": "be",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.56,
+   "end": 116.56,
+   "w": "humble",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.61,
+   "end": 116.76,
+   "w": "be",
+   "who": "OTHER"
+  },
+  {
+   "t": 116.76,
+   "end": 117.36,
+   "w": "humble.",
+   "who": "OTHER"
+  },
+  {
+   "t": 117.36,
+   "end": 117.46,
+   "w": "Wait,",
+   "who": "SPEED"
+  },
+  {
+   "t": 117.46,
+   "end": 117.72,
+   "w": "I",
+   "who": "SPEED"
+  },
+  {
+   "t": 117.72,
+   "end": 118.17,
+   "w": "left",
+   "who": "SPEED"
+  },
+  {
+   "t": 118.46,
+   "end": 118.91,
+   "w": "Jason",
+   "who": "SPEED"
+  },
+  {
+   "t": 122.38,
+   "end": 122.9,
+   "w": "Wait",
+   "who": "SPEED"
+  },
+  {
+   "t": 122.9,
+   "end": 123.35,
+   "w": "what",
+   "who": "SPEED"
+  },
+  {
+   "t": 127.7,
+   "end": 128.15,
+   "w": "Come",
+   "who": "OTHER"
+  },
+  {
+   "t": 128.6,
+   "end": 129.05,
+   "w": "back",
+   "who": "OTHER"
+  },
+  {
+   "t": 131.78,
+   "end": 131.88,
+   "w": "We",
+   "who": "KAI"
+  },
+  {
+   "t": 131.88,
+   "end": 132.02,
+   "w": "need",
+   "who": "KAI"
+  },
+  {
+   "t": 132.02,
+   "end": 132.14,
+   "w": "that",
+   "who": "KAI"
+  },
+  {
+   "t": 132.14,
+   "end": 132.24,
+   "w": "back",
+   "who": "KAI"
+  },
+  {
+   "t": 132.24,
+   "end": 132.32,
+   "w": "and",
+   "who": "KAI"
+  },
+  {
+   "t": 132.32,
+   "end": 132.42,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 132.42,
+   "end": 132.66,
+   "w": "don't",
+   "who": "KAI"
+  },
+  {
+   "t": 132.66,
+   "end": 132.92,
+   "w": "lie",
+   "who": "KAI"
+  },
+  {
+   "t": 132.92,
+   "end": 133.06,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 133.06,
+   "end": 133.4,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 133.4,
+   "end": 133.85,
+   "w": "agree",
+   "who": "KAI"
+  },
+  {
+   "t": 134.22,
+   "end": 134.36,
+   "w": "as",
+   "who": "KAI"
+  },
+  {
+   "t": 134.36,
+   "end": 134.54,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 134.54,
+   "end": 134.84,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 134.84,
+   "end": 135.1,
+   "w": "agree",
+   "who": "KAI"
+  },
+  {
+   "t": 135.1,
+   "end": 135.22,
+   "w": "We",
+   "who": "KAI"
+  },
+  {
+   "t": 135.22,
+   "end": 135.32,
+   "w": "should",
+   "who": "KAI"
+  },
+  {
+   "t": 135.32,
+   "end": 135.44,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 135.44,
+   "end": 135.6,
+   "w": "that",
+   "who": "KAI"
+  },
+  {
+   "t": 135.6,
+   "end": 135.7,
+   "w": "as",
+   "who": "KAI"
+  },
+  {
+   "t": 135.7,
+   "end": 135.88,
+   "w": "a",
+   "who": "KAI"
+  },
+  {
+   "t": 135.88,
+   "end": 136.1,
+   "w": "victory",
+   "who": "KAI"
+  },
+  {
+   "t": 136.1,
+   "end": 136.4,
+   "w": "lap",
+   "who": "KAI"
+  },
+  {
+   "t": 136.4,
+   "end": 136.58,
+   "w": "after",
+   "who": "KAI"
+  },
+  {
+   "t": 136.58,
+   "end": 136.82,
+   "w": "this",
+   "who": "KAI"
+  },
+  {
+   "t": 136.82,
+   "end": 137.27,
+   "w": "bank.",
+   "who": "KAI"
+  },
+  {
+   "t": 137.66,
+   "end": 137.78,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 137.78,
+   "end": 137.96,
+   "w": "do",
+   "who": "KAI"
+  },
+  {
+   "t": 137.96,
+   "end": 138.24,
+   "w": "not",
+   "who": "KAI"
+  },
+  {
+   "t": 138.24,
+   "end": 138.8,
+   "w": "think",
+   "who": "KAI"
+  },
+  {
+   "t": 138.8,
+   "end": 138.96,
+   "w": "I",
+   "who": "KAI"
+  },
+  {
+   "t": 138.96,
+   "end": 139.08,
+   "w": "think",
+   "who": "KAI"
+  },
+  {
+   "t": 139.08,
+   "end": 139.6,
+   "w": "it's",
+   "who": "KAI"
+  },
+  {
+   "t": 139.6,
+   "end": 140.2,
+   "w": "much",
+   "who": "KAI"
+  },
+  {
+   "t": 140.2,
+   "end": 140.64,
+   "w": "like",
+   "who": "KAI"
+  },
+  {
+   "t": 140.94,
+   "end": 141.4,
+   "w": "where's",
+   "who": "SPEED"
+  },
+  {
+   "t": 141.48,
+   "end": 142.1,
+   "w": "Jason",
+   "who": "SPEED"
+  },
+  {
+   "t": 142.24,
+   "end": 142.6,
+   "w": "at?",
+   "who": "SPEED"
+  },
+  {
+   "t": 142.58,
+   "end": 142.94,
+   "w": "better",
+   "who": "KAI"
+  },
+  {
+   "t": 142.94,
+   "end": 143.2,
+   "w": "for",
+   "who": "KAI"
+  },
+  {
+   "t": 143.2,
+   "end": 143.42,
+   "w": "us",
+   "who": "KAI"
+  },
+  {
+   "t": 143.42,
+   "end": 143.94,
+   "w": "to",
+   "who": "KAI"
+  },
+  {
+   "t": 143.94,
+   "end": 144.39,
+   "w": "arm.",
+   "who": "KAI"
+  },
+  {
+   "t": 144.56,
+   "end": 144.68,
+   "w": "Let's",
+   "who": "KAI"
+  },
+  {
+   "t": 144.68,
+   "end": 144.8,
+   "w": "get",
+   "who": "KAI"
+  },
+  {
+   "t": 144.8,
+   "end": 144.92,
+   "w": "this",
+   "who": "KAI"
+  },
+  {
+   "t": 144.92,
+   "end": 145.02,
+   "w": "out",
+   "who": "KAI"
+  },
+  {
+   "t": 145.02,
+   "end": 145.12,
+   "w": "the",
+   "who": "KAI"
+  },
+  {
+   "t": 145.12,
+   "end": 145.57,
+   "w": "way",
+   "who": "KAI"
+  }
+ ],
+ "overlaps": [
+  [
+   101.56,
+   101.72
+  ]
+ ],
+ "highlights": [
+  {
+   "t": 119.6,
+   "end": 121.4,
+   "who": "KAI",
+   "what": "Spins out on the highway and another car slams into him, then he recovers (best action moment)"
+  },
+  {
+   "t": 106.0,
+   "end": 106.6,
+   "who": "KAI",
+   "what": "Hard cut into the map with a glitchy colour flash"
+  },
+  {
+   "t": 111.0,
+   "end": 117.0,
+   "who": "KAI",
+   "what": "Map: 'The cops are actively looking for you in this area', then sets a route to tail a security van"
+  },
+  {
+   "t": 118.3,
+   "end": 119.0,
+   "who": "KAI",
+   "what": "Colour-flash transition back out of the map at speed"
+  },
+  {
+   "t": 126.8,
+   "end": 127.6,
+   "who": "KAI",
+   "what": "Near-miss: another red car cuts across right next to him"
+  },
+  {
+   "t": 143.0,
+   "end": 146.0,
+   "who": "KAI",
+   "what": "Drifts the car through a busy intersection past traffic"
+  },
+  {
+   "t": 123.0,
+   "end": 127.0,
+   "who": "SPEED",
+   "what": "Boat races under the highway bridge"
+  },
+  {
+   "t": 134.0,
+   "end": 136.0,
+   "who": "SPEED",
+   "what": "Hard turn in the boat, spray"
+  },
+  {
+   "t": 140.5,
+   "end": 141.5,
+   "who": "SPEED",
+   "what": "Camera swings out beside the boat (side shot)"
+  }
+ ],
+ "method": [
+  "Each vocal stem transcribed separately (whisper.cpp small.en, DTW word times, -0.10 s).",
+  "Who: (1) mic level - a streamer's own words are 8-13 dB louder on his own vocal stem than on the other stream (Discord carries them across quieter); a voice equally loud on both, or only on one stream and absent from the other's call audio, is not either streamer's mic. (2) Voice prints (Resemblyzer), enrolled on Speed 'Okay, that's 200K' + 'Wait, I left Jason' + 'Wait, what' (Speed stem) and Kai 'We need that back... victory lap after this bank' (Kai stem); Kai's real lines score 0.74-0.95 to Kai's print. (3) On-screen game subtitles (OCR) for NPC/character dialogue.",
+  "Facecam mouth movement was checked but is noisy on Kai's tiny cam; it only broke ties.",
+  "Wording is whisper's, with two fixes: '200 K' joined to '200K' (DTW had put 'K' a second late), 'victory left' -> 'victory lap'. 'and I don't lie' is really 'I ain't gonna lie'."
+ ],
+ "other_lines": [
+  {
+   "t": 100.3,
+   "end": 101.7,
+   "text": "Yeah, I'm buying because",
+   "why": "game character dialogue, on-screen subtitle on Kai's game"
+  },
+  {
+   "t": 102.8,
+   "end": 104.3,
+   "text": "I'll send you the route",
+   "why": "game NPC (Yasmani) dialogue, on-screen subtitle"
+  },
+  {
+   "t": 109.7,
+   "end": 115.6,
+   "text": "That bag is not secured. I still gotta get that bag. I'm gonna hold that bag. No cooldown on this. Okay. Um, okay",
+   "why": "same level on both streams (+0.9 dB) and only 0.56-0.63 to either voice print: not Speed's or Kai's mic. Most likely a third person in the call; could be in-game voice"
+  },
+  {
+   "t": 115.6,
+   "end": 117.1,
+   "text": "be humble, be humble, be humble, be humble",
+   "why": "only on Kai's stream (-14 dB on Speed's), weak to both prints (0.50 / 0.57): most likely music/radio in Kai's game (the Kendrick line), not Kai talking"
+  },
+  {
+   "t": 127.6,
+   "end": 129.2,
+   "text": "Come back",
+   "why": "only on Kai's stream, absent from Speed's (-43 dB): in-game voice, not Kai's mic"
+  }
+ ],
+ "changes_from_v1": [
+  "'Where's Jason at?' stays SPEED (+4-5 dB on Speed's mic, closer to Speed's print).",
+  "'Okay, that's 200K', 'What?', 'Oh my god', 'Wait, I left Jason', 'Wait, what' confirmed SPEED.",
+  "'That bag is not secured...' and 'be humble x4' were SPEED in v1, now OTHER. 'Come back' was KAI, now OTHER.",
+  "Kai's lines 131.8-140.6 and 142.5-145.6 confirmed KAI (prints 0.67-0.95)."
+ ]
+}
